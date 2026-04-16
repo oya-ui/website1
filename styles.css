@@ -96,6 +96,18 @@ dd {
   background: linear-gradient(180deg, var(--color-surface) 0%, var(--color-bg) 100%);
 }
 
+.brand {
+  margin: 0 auto 1.5rem;
+  max-width: min(100%, 22rem);
+  text-align: center;
+}
+
+.brand-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .eyebrow {
   margin: 0 0 0.75rem;
   font-size: 0.875rem;
